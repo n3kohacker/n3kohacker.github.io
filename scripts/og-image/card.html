@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!--
+    Link-preview card (Open Graph / X / Discord / LinkedIn), 1200×630.
+    Rendered to public/og-image.jpg by `npm run og-image`.
+    Keep the text in step with src/data/profile.js and index.html, and
+    re-render when the headline role, employer or location changes.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --ink: #0c0c0e;
+      --ink-2: #3f3f46;
+      --muted: #6b6b74;
+      --line: #e7e7e4;
+      --chip: #efefec;
+      --accent: #3b5bdb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    html,
+    body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+    }
+
+    body {
+      background: var(--bg);
+      font-family: 'Inter', sans-serif;
+      color: var(--ink-2);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      display: flex;
+      width: 1200px;
+      height: 630px;
+    }
+
+    .text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 64px 48px 64px 76px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 22px;
+      color: var(--accent);
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 40px;
+      height: 2px;
+      background: currentColor;
+    }
+
+    h1 {
+      font-size: 108px;
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.045em;
+      color: var(--ink);
+    }
+
+    .role {
+      margin-top: 30px;
+      font-size: 42px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .sub {
+      margin-top: 10px;
+      font-size: 27px;
+      color: var(--muted);
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 24px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #1f9d55;
+      box-shadow: 0 0 0 5px rgb(31 157 85 / 0.16);
+    }
+
+    .portrait {
+      flex: none;
+      width: 400px;
+      margin: 48px 48px 48px 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--chip);
+    }
+
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* Shift right so the face sits centred with room in the direction it faces. */
+      object-position: 76% 40%;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="text">
+      <p class="eyebrow">selfishgene42.github.io</p>
+      <div>
+        <h1>Rafdy<br />Amestira</h1>
+        <p class="role">Senior DevOps/SRE Engineer</p>
+        <p class="sub">Accenture · AWS Certified Solutions Architect</p>
+      </div>
+      <p class="status"><span class="dot"></span>Open to roles across APAC · Jakarta, Indonesia</p>
+    </div>
+    <div class="portrait">
+      <img src="../../public/img/mainprofile.jpg" alt="" />
+    </div>
+  </div>
+</body>
+</html>

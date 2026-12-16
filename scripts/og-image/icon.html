@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!--
+    Raster versions of public/favicon.svg, rendered by `npm run og-image`:
+      ?shape=square  → public/apple-touch-icon.png (iOS rounds the corners itself)
+      ?shape=rounded → public/favicon.ico (transparent corners)
+    Keep the mark in step with public/favicon.svg.
+  -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&display=block" rel="stylesheet" />
+  <style>
+    html,
+    body {
+      margin: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    svg {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <rect id="bg" width="64" height="64" rx="14" fill="#0c0c0e" />
+    <text x="32" y="43" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="-1.5" fill="#fafaf9">RA</text>
+  </svg>
+  <script>
+    if (new URLSearchParams(location.search).get('shape') === 'square') {
+      document.getElementById('bg').setAttribute('rx', '0');
+    }
+  </script>
+</body>
+</html>
