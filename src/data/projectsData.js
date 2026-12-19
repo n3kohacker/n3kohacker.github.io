@@ -6,14 +6,14 @@ const projects = [
     Icon: TbRobot,
     description:
       'Three-wheeled omnidirectional robot utilizing kiwi drive kinematics for full-range motion control. Wirelessly operated via a Nintendo Nunchuck controller over Bluetooth.',
-    repoUrl: 'https://github.com/selfishgene42/holonomicrorobot',
+    repoUrl: 'https://github.com/n3kohacker/holonomicrorobot',
   },
   {
     title: 'IoT ECG Monitor',
     Icon: TbHeartbeat,
     description:
       'Real-time electrocardiogram monitoring system built with MQTT messaging protocol. Streams live ECG data to a web dashboard, enabling remote patient monitoring for healthcare providers.',
-    repoUrl: 'https://github.com/selfishgene42/Realtime-Heart-Monitor',
+    repoUrl: 'https://github.com/n3kohacker/Realtime-Heart-Monitor',
   },
   {
     title: 'MQTT Smart Home',
@@ -41,7 +41,7 @@ const projects = [
     Icon: TbFaceId,
     description:
       'Computer vision application implementing K-Nearest Neighbors (KNN) algorithm for facial recognition. Applicable to attendance tracking, access control, and security systems.',
-    repoUrl: 'https://github.com/selfishgene42/facerecognition',
+    repoUrl: 'https://github.com/n3kohacker/facerecognition',
   },
 ];
 

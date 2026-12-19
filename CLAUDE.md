@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal portfolio website for Rafdy Amestira, hosted via GitHub Pages at `selfishgene42.github.io`. Built with React + Vite. Originally based on the iPortfolio Bootstrap template (archived in `_archive/`).
+Personal portfolio website for Rafdy Amestira, hosted via GitHub Pages at `n3kohacker.github.io`. Built with React + Vite. Originally based on the iPortfolio Bootstrap template (archived in `_archive/`).
 
 ## Development
 

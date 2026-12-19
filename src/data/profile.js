@@ -13,7 +13,7 @@ export const profile = {
 
 // The GitHub account was renamed from "arafdy"; the old profile URL 404s.
 export const socialLinks = [
-  { label: 'GitHub', url: 'https://github.com/selfishgene42', Icon: TbBrandGithub },
+  { label: 'GitHub', url: 'https://github.com/n3kohacker', Icon: TbBrandGithub },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/arafdy', Icon: TbBrandLinkedin },
   // Discord profile URLs need the numeric user ID, not the username.
   { label: 'Discord', url: 'https://discord.com/users/426360756167245835', Icon: TbBrandDiscord },
