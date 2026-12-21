@@ -31,7 +31,7 @@ export default function About() {
             <p>
               Today I work as a DevOps/SRE Engineer at Accenture in Jakarta, at the Business
               &amp; Integration Senior Arch Analyst level. I help enterprise clients move from
-              on-premises infrastructure to the cloud, assess and migrate databases from Oracle to EDB
+              on-premises infrastructure to the cloud, assess database migrations from Oracle to EDB
               Postgres (cutting license costs by 90%), modernize their platforms with
               Kubernetes, OpenShift, Kong API Gateway and Redis, and keep production stable
               through fast incident response and clear observability. I hold the AWS Certified

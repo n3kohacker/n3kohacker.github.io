@@ -1,6 +1,7 @@
 // Kept in line with the LinkedIn profile (linkedin.com/in/arafdy).
 // An entry has either `subtitle` (one role) or `roles` (a progression,
-// newest first). `skills` renders as tags.
+// newest first; a role can list its own `highlights`, shown under its
+// title). `skills` renders as tags.
 
 export const experience = [
   {
@@ -10,6 +11,9 @@ export const experience = [
       {
         name: 'DevOps/SRE Engineer (Business & Integration Senior Arch Analyst)',
         period: 'Dec 2026 – Present',
+        highlights: [
+          'Assessing the migration of databases from Oracle to EDB Postgres, cutting license costs by 90%.',
+        ],
       },
       {
         name: 'DevOps/SRE Engineer (Business & Integration Arch Analyst)',
@@ -20,7 +24,6 @@ export const experience = [
       'Site reliability and DevOps engineering for enterprise clients, with a focus on cloud migration, platform modernization, and production stability.',
     responsibilities: [
       'Migrated client infrastructure from on-premises to the cloud with minimal disruption, improving scalability and reliability.',
-      'Assessed and migrated databases from Oracle to EDB Postgres, cutting database license costs by 90%.',
       'Deployed and operate core platform infrastructure (Kubernetes clusters, Redis caching, and Kong API Gateway), improving deployment efficiency and system resilience.',
       'Drive platform modernization across the stack: revamped API gateways, upgraded messaging protocols, and implemented data caching and storage solutions that boosted performance.',
       'Rapidly root-cause production incidents, reducing downtime and client impact while keeping all production environments stable.',

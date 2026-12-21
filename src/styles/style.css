@@ -625,11 +625,11 @@ a {
   border-left: 1px solid var(--line-strong);
 }
 
-.timeline-roles li {
+.timeline-roles > li {
   position: relative;
 }
 
-.timeline-roles li::before {
+.timeline-roles > li::before {
   content: '';
   position: absolute;
   left: calc(-1.1rem - 4px);
@@ -640,7 +640,7 @@ a {
   background: var(--line-strong);
 }
 
-.timeline-roles li:first-child::before {
+.timeline-roles > li:first-child::before {
   background: var(--accent);
 }
 
@@ -655,6 +655,26 @@ a {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--muted);
+}
+
+.role-highlights {
+  margin: 0.45rem 0 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+  max-width: 72ch;
+}
+
+.role-highlights li {
+  padding-left: 0.25rem;
+  line-height: 1.65;
+}
+
+.role-highlights li + li {
+  margin-top: 0.35rem;
+}
+
+.role-highlights li::marker {
+  color: var(--accent);
 }
 
 .tags {
